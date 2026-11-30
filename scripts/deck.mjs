@@ -116,7 +116,7 @@ const board10 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" r
 <line x1="0" y1="292" x2="480" y2="292" stroke="${MAP_LINE}" stroke-opacity="0.55"/>
 </svg>`
 
-const board11 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wireframe of the map opening">
+const board11 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wireframe of the report opening">
 <rect width="480" height="300" fill="${MAP_BG}"/>
 <g stroke="${MAP_LINE}" fill="none">
   <rect x="20" y="28" width="140" height="52"/><rect x="20" y="124" width="140" height="52"/><rect x="20" y="220" width="140" height="52"/>
@@ -170,7 +170,7 @@ const board13 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" r
 <path d="M235 150 C 245 145 245 155 235 150" fill="none" stroke="#f7f3e8"/>
 </svg>`
 
-const board14 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wireframe of the close — the completed map and tagline">
+const board14 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wireframe of the close — the completed report and tagline">
 <rect width="480" height="300" fill="${MAP_BG}"/>
 <g stroke="${MAP_LINE}" fill="none">
   <rect x="20" y="24" width="130" height="44"/><rect x="20" y="104" width="130" height="44"/><rect x="20" y="184" width="130" height="44"/>
@@ -189,7 +189,7 @@ const board14 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" r
 <rect x="330" y="226" width="130" height="44" stroke="${GREEN}" fill="none"/>
 <text x="395" y="250" text-anchor="middle" fill="${GREEN}" ${M} font-size="12" font-weight="700">SIGNED</text>
 <text x="240" y="274" text-anchor="middle" fill="#f7f3e8" ${M} font-size="11" font-weight="700">SPEND IS MEASURABLE, NOT INFERRED.</text>
-<text x="460" y="292" text-anchor="end" fill="${MAP_TEXT}" ${M} font-size="9">cost.py</text>
+<text x="460" y="292" text-anchor="end" fill="${MAP_TEXT}" ${M} font-size="9">smoke-alarm</text>
 </svg>`
 
 const boards = [
@@ -200,13 +200,13 @@ const boards = [
   { n: 5, title: 'The Workpaper', tone: 'warm', body: 'The workpaper\u2019s Oct vs Nov block: two trend columns \u2014 tokens +9.1%, revenue +2.0% \u2014 the gap highlighted; in the margin, 157,600 \u00f7 140,000 = 1.13.', focus: 'the two trend lines refusing to align', second: 'the 113\u00a2 \u2014 the circled division in the margin', not: 'the presenter explaining it \u2014 the numbers carry the board', light: 'warm, spreadsheet white' },
   { n: 6, title: 'The Suspects', tone: 'warm', body: 'Diptych of two hands holding two printouts: TechCrunch (SABOTAGE? in red) \u00b7 Business Insider (highlighted quote, red margin note).', focus: 'the red marks \u2014 the two accusations', second: 'the headline texts', not: 'a face \u2014 hands only', light: 'warm; the only two reds so far' },
   { n: 7, title: 'The Signature', tone: 'warm', body: 'Close-up of the 302 page: his name printed under an empty line; a pen resting parallel, not touching.', focus: 'the empty signature line', second: 'the pen \u2014 the temptation', not: 'a hand reaching for it', light: 'the page is the brightest object in the room' },
-  { n: 8, title: 'The Screen', tone: 'warm', body: 'The mock OS desktop exactly as composed: icons, windows, taskbar, 3:47 PM, 14%.', focus: 'the broken Attribution Map shortcut with the red !', second: 'the clutter \u2014 eye path: the day\u2019s files, then the one icon that isn\u2019t his', not: 'any other deliberate red \u2014 the ! is the only saturated mark', light: 'cool monitor glow, everything desaturated but the !', frame: board8 },
+  { n: 8, title: 'The Screen', tone: 'warm', body: 'The mock OS desktop exactly as composed: icons, windows, taskbar, 3:47 PM, 14%.', focus: 'the broken Monitor shortcut with the red !', second: 'the clutter \u2014 eye path: the day\u2019s files, then the one icon that isn\u2019t his', not: 'any other deliberate red \u2014 the ! is the only saturated mark', light: 'cool monitor glow, everything desaturated but the !', frame: board8 },
   { n: 9, title: 'The Dialog', tone: 'warm', body: 'The screen fills the frame; the dialog box: \u201cThe item that this shortcut refers to has not been produced. It may have been moved or never existed.\u201d', focus: 'the words never existed', second: 'the cursor, still on the icon', not: 'mid-click motion \u2014 this is the after-still', light: 'dark screen, white dialog', frame: board9 },
-  { n: 10, title: 'The Fold', tone: 'hinge', body: 'Windows cascading into the taskbar, wallpaper dissolving, screen draining to black.', focus: 'the motion \u2014 the collapse', second: 'the first edge of the map appearing from the void', not: 'any readable desktop element \u2014 everything is already gone', light: 'warm draining to black \u2014 the transition board', frame: board10 },
-  { n: 11, title: 'The Map Opens', tone: 'indigo', body: 'Full spread (double-width): three lenses left, spine center, terminus right.', focus: 'the three lenses at the moment of folding onto the spine', second: 'the terminus far right \u2014 one red node, the signature', not: 'text-heavy labels \u2014 the map reads graphically', light: 'deep indigo field, phosphor-blue edges', frame: board11 },
-  { n: 12, title: 'The Witness', tone: 'indigo', body: 'Close-up inside the map: the untagged 21.1M node receiving its edges \u2014 key, job, owner.', focus: 'the node finding its home, label resolving from untagged to its names', second: 'the edges arriving', not: 'the word untagged still attached after resolution', light: 'blue, the node brightening', frame: board12 },
+  { n: 10, title: 'The Fold', tone: 'hinge', body: 'Windows cascading into the taskbar, wallpaper dissolving, screen draining to black.', focus: 'the motion \u2014 the collapse', second: 'the first edge of the report appearing from the void', not: 'any readable desktop element \u2014 everything is already gone', light: 'warm draining to black \u2014 the transition board', frame: board10 },
+  { n: 11, title: 'The Report Opens', tone: 'indigo', body: 'Full spread (double-width): three lenses left, spine center, terminus right.', focus: 'the three lenses at the moment of folding onto the spine', second: 'the terminus far right \u2014 one red node, the signature', not: 'text-heavy labels \u2014 the report reads graphically', light: 'deep indigo field, phosphor-blue edges', frame: board11 },
+  { n: 12, title: 'The Witness', tone: 'indigo', body: 'Close-up inside the report: the untagged 21.1M node receiving its edges \u2014 key, job, owner.', focus: 'the node finding its home, label resolving from untagged to its names', second: 'the edges arriving', not: 'the word untagged still attached after resolution', light: 'blue, the node brightening', frame: board12 },
   { n: 13, title: 'The Flip', tone: 'flip', body: 'The 302 terminus: red NOT SIGNED flipping to green SIGNED.', focus: 'the flip \u2014 the last red in the story', second: 'the completed edges feeding it', not: 'red anywhere else in the frame', light: 'the single green \u2014 first and only', frame: board13 },
-  { n: 14, title: 'The Close', tone: 'close', body: 'Wide return: the completed map; beneath it, SPEND IS MEASURABLE, NOT INFERRED; cost.py sigil small in a corner; the desk below, dim, empty.', focus: 'the tagline', second: 'the empty chair \u2014 the buyer\u2019s seat, now theirs', not: 'the presenter \u2014 the story ends on the product, not the man', light: 'the map\u2019s blue, the one green, the desk\u2019s warmth faded below', frame: board14 },
+  { n: 14, title: 'The Close', tone: 'close', body: 'Wide return: the completed report; beneath it, SPEND IS MEASURABLE, NOT INFERRED; smoke-alarm sigil small in a corner; the desk below, dim, empty.', focus: 'the tagline', second: 'the empty chair \u2014 the buyer\u2019s seat, now theirs', not: 'the presenter \u2014 the story ends on the product, not the man', light: 'the report\u2019s blue, the one green, the desk\u2019s warmth faded below', frame: board14 },
 ]
 
 const total = boards.length
@@ -221,7 +221,7 @@ const slides = [
     board: b.n,
     frame: b.frame,
   })),
-  { title: 'The still-life', tone: 'close', body: 'Four boards survive as a four-frame strip \u2014 the pitch\u2019s minimal skeleton: 1 \u2192 9 \u2192 11 \u2192 14. The room, the dialog, the map, the tagline. If the pitch cannot be told in those four stills, the story is being carried by the frames between them. The map boards are the monitor\u2019s report \u2014 what it saw while the desk was still arguing.', meta: false, kicker: 'throughline' },
+  { title: 'The still-life', tone: 'close', body: 'Four boards survive as a four-frame strip \u2014 the pitch\u2019s minimal skeleton: 1 \u2192 9 \u2192 11 \u2192 14. The room, the dialog, the report, the tagline. If the pitch cannot be told in those four stills, the story is being carried by the frames between them. The report boards are the monitor\u2019s report \u2014 what it saw while the desk was still arguing.', meta: false, kicker: 'throughline' },
 ]
 
 const slideCount = slides.length

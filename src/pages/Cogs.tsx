@@ -60,9 +60,9 @@ function MapView({ onClose }: { onClose: () => void }) {
   return (
     <div className="relative min-h-[600px] flex-1 overflow-hidden bg-[#100d26]">
       <div className="absolute left-4 top-3 text-[11px] tracking-wider text-[#7ab8ff]">
-        The map — where every token goes
+        The monitor's report — where every token goes
       </div>
-      <svg viewBox="0 0 820 440" preserveAspectRatio="xMidYMid meet" className="h-full w-full" role="img" aria-label="The attribution map: three testimonies fold into one stream, five feature nodes, one signed certification.">
+      <svg viewBox="0 0 820 440" preserveAspectRatio="xMidYMid meet" className="h-full w-full" role="img" aria-label="The monitor's report: three testimonies fold into one stream, five feature nodes, one signed certification.">
         <defs>
           <marker id="fold-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M0 0L8 4L0 8Z" fill="#7ab8ff" />
@@ -109,8 +109,8 @@ function MapView({ onClose }: { onClose: () => void }) {
       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between border-t border-[#2a2450] bg-[#0d0a20] px-4 py-3">
         <span className="text-[10px] tracking-[0.18em] text-[#d9d3c6]">SPEND IS MEASURABLE, NOT INFERRED.</span>
         <span className="flex items-center gap-3">
-          <span className="text-[10px] text-[#7ab8ff]">cost.py</span>
-          <RetroButton onClick={onClose}>Close the map</RetroButton>
+          <span className="text-[10px] text-[#7ab8ff]">smoke-alarm</span>
+          <RetroButton onClick={onClose}>Close the report</RetroButton>
         </span>
       </div>
     </div>
@@ -149,7 +149,7 @@ export function Cogs() {
         each counted the same token bill — three inferences, because no one observed the
         transactions themselves. A smoke-alarm watches the normal flow: the perturbation is the
         smoke, and the wobble in the cost math is the alarm. The certification is due Sunday.
-        Double-click the broken icon — or press <span className="text-cream">Open the map</span> on the desk.
+        Double-click the broken icon — or press <span className="text-cream">Open the report</span> on the desk.
       </p>
 
       <div className="mt-10 overflow-hidden rounded-2xl border border-line">
@@ -182,12 +182,12 @@ export function Cogs() {
                             <span className="absolute -right-1 -top-1 text-[10px] font-bold leading-none text-red-600">!</span>
                           </span>
                         }
-                        label="Attribution Map"
+                        label="Monitor"
                         onSelect={() => setScene('dialog')}
                         onDoubleClick={() => setScene('dialog')}
                       />
                     </RetroTooltipTrigger>
-                    <RetroTooltipContent side="right">This item has not been produced.</RetroTooltipContent>
+                    <RetroTooltipContent side="right">This monitor has not been switched on.</RetroTooltipContent>
                   </RetroTooltip>
                 </div>
 
@@ -277,7 +277,7 @@ export function Cogs() {
                   </div>
                 </RetroWindow>
                 <div className="flex items-center gap-3">
-                  <RetroButton isDefault onClick={() => setScene('map')}>Open the map</RetroButton>
+                  <RetroButton isDefault onClick={() => setScene('map')}>Open the report</RetroButton>
                   <RetroControlStrip>
                     <RetroControlStripModule icon={<RetroIconNetwork />} label="Network" text="VPN" />
                     <RetroControlStripModule icon={<RetroIconPreferences />} label="Battery" text="14%" />
@@ -297,17 +297,17 @@ export function Cogs() {
         >
           <RetroAlertDialogContent>
             <RetroAlertDialogHeader>
-              <RetroAlertDialogTitle>Attribution Map</RetroAlertDialogTitle>
+              <RetroAlertDialogTitle>Monitor</RetroAlertDialogTitle>
             </RetroAlertDialogHeader>
             <RetroAlertDialogBody variant="note">
               <RetroAlertDialogDescription>
-                The item that this shortcut refers to has not been produced. It may have been
-                moved or never existed.
+                This monitor has not been switched on. The transactions are still running,
+                and no one is watching them.
               </RetroAlertDialogDescription>
             </RetroAlertDialogBody>
             <RetroAlertDialogFooter>
               <RetroAlertDialogCancel>Cancel</RetroAlertDialogCancel>
-              <RetroAlertDialogAction onClick={() => setScene('map')}>Make it</RetroAlertDialogAction>
+              <RetroAlertDialogAction onClick={() => setScene('map')}>Switch it on</RetroAlertDialogAction>
             </RetroAlertDialogFooter>
 
           </RetroAlertDialogContent>
