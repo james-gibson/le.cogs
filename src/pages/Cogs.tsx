@@ -56,13 +56,26 @@ const NODES = [
   { name: 'vendor-side gap', tokens: '8.7M', dollars: '$66,990', note: 'prefetch · retries · scaffolding' },
 ]
 
+const REVEAL_STAGES = [
+  { caption: 'the report opens', next: 'Fan out' },
+  { caption: 'the witness testifies', next: 'Flip the signature' },
+  { caption: 'the signature flips', next: 'The tagline' },
+  { caption: 'SPEND IS MEASURABLE, NOT INFERRED.', next: null },
+]
+
 function MapView({ onClose }: { onClose: () => void }) {
+  const [stage, setStage] = useState(0)
+  const fanOut = stage >= 1
+  const signed = stage >= 2
+  const done = stage >= 3
+  const step = REVEAL_STAGES[stage]
+
   return (
     <div className="relative min-h-[600px] flex-1 overflow-hidden bg-[#100d26]">
       <div className="absolute left-4 top-3 text-[11px] tracking-wider text-[#7ab8ff]">
         The monitor's report — where every token goes
       </div>
-      <svg viewBox="0 0 820 440" preserveAspectRatio="xMidYMid meet" className="h-full w-full" role="img" aria-label="The monitor's report: three testimonies fold into one stream, five feature nodes, one signed certification.">
+      <svg viewBox="0 0 820 440" preserveAspectRatio="xMidYMid meet" className="h-full w-full" role="img" aria-label="The monitor's report: three testimonies fold into one stream, then fan out into five feature nodes and one certification.">
         <defs>
           <marker id="fold-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M0 0L8 4L0 8Z" fill="#7ab8ff" />
@@ -84,7 +97,7 @@ function MapView({ onClose }: { onClose: () => void }) {
         <text x={367} y={200} fontSize={14} fontWeight={700} fill="#d9d3c6" textAnchor="middle" fontFamily="var(--os9-font-mono)">246.5M</text>
         <text x={367} y={216} fontSize={10} fill="#7ab8ff" textAnchor="middle" fontFamily="var(--os9-font-mono)">one stream</text>
         <text x={367} y={229} fontSize={9} fill="#8b84b8" textAnchor="middle" fontFamily="var(--os9-font-mono)">three views</text>
-        {NODES.map((node, i) => {
+        {fanOut && NODES.map((node, i) => {
           const y = 14 + i * 62
           const att = i === 3
           return (
@@ -99,18 +112,24 @@ function MapView({ onClose }: { onClose: () => void }) {
             </g>
           )
         })}
-        <rect x={470} y={344} width={252} height={54} rx={3} fill="#0d2b1d" stroke="#1fbf6b" strokeWidth={1.5} />
+        <rect x={470} y={344} width={252} height={54} rx={3} fill={signed ? '#0d2b1d' : '#2a1014'} stroke={signed ? '#1fbf6b' : '#ff4d5e'} strokeWidth={1.5} />
         <text x={596} y={368} fontSize={11} fill="#7ab8ff" textAnchor="middle" fontFamily="var(--os9-font-mono)">302 — Certification</text>
-        <text x={596} y={388} fontSize={15} fontWeight={700} fill="#1fbf6b" textAnchor="middle" fontFamily="var(--os9-font-mono)">SIGNED</text>
+        <text x={596} y={388} fontSize={15} fontWeight={700} fill={signed ? '#1fbf6b' : '#ff4d5e'} textAnchor="middle" fontFamily="var(--os9-font-mono)">{signed ? 'SIGNED' : 'NOT SIGNED'}</text>
         <text x={16} y={424} fontSize={10} fill="#8b84b8" fontFamily="var(--os9-font-mono)">
           inference +9.1% vs revenue +2.0% — 157,600 ÷ 140,000 = a dollar thirteen of tokens per new dollar of goods
         </text>
       </svg>
       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between border-t border-[#2a2450] bg-[#0d0a20] px-4 py-3">
-        <span className="text-[10px] tracking-[0.18em] text-[#d9d3c6]">SPEND IS MEASURABLE, NOT INFERRED.</span>
+        <span className="text-[10px] tracking-[0.18em] text-[#d9d3c6]">{step.caption}</span>
         <span className="flex items-center gap-3">
-          <span className="text-[10px] text-[#7ab8ff]">smoke-alarm</span>
-          <RetroButton onClick={onClose}>Close the report</RetroButton>
+          {done ? (
+            <>
+              <span className="text-[10px] text-[#7ab8ff]">smoke-alarm</span>
+              <RetroButton onClick={onClose}>Close the report</RetroButton>
+            </>
+          ) : (
+            <RetroButton onClick={() => setStage((st) => st + 1)}>{step.next}</RetroButton>
+          )}
         </span>
       </div>
     </div>
