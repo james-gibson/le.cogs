@@ -121,24 +121,19 @@ const board11 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" r
 <g stroke="${MAP_LINE}" fill="none">
   <rect x="20" y="28" width="140" height="52"/><rect x="20" y="124" width="140" height="52"/><rect x="20" y="220" width="140" height="52"/>
   <rect x="248" y="122" width="64" height="52"/>
-  <rect x="336" y="16" width="128" height="36"/><rect x="336" y="64" width="128" height="36"/><rect x="336" y="112" width="128" height="36"/>
-  <rect x="336" y="160" width="128" height="36"/><rect x="336" y="208" width="128" height="36"/>
-  <rect x="336" y="256" width="128" height="36"/>
   <path d="M160 54 C 200 54 200 148 248 148"/><path d="M160 150 C 200 150 200 148 248 148"/>
   <path d="M160 246 C 200 246 200 148 248 148"/>
-  <path d="M312 148 L 336 148"/>
+  <path d="M312 148 L 372 148" stroke-dasharray="4 3"/>
+  <rect x="372" y="122" width="88" height="52" stroke="${RED}"/>
 </g>
 <g fill="${MAP_TEXT}" ${M} font-size="10">
   <text x="30" y="48">vendor invoice</text><text x="30" y="64">246.5M</text>
   <text x="30" y="144">internal meter</text><text x="30" y="160">237.8M</text>
   <text x="30" y="240">engineering</text><text x="30" y="256">~200M</text>
-  <text x="258" y="148" text-anchor="middle">246.5M</text>
-  <text x="346" y="38">billing-service</text><text x="346" y="86">cortex-agent</text><text x="346" y="134">evals-grid</text>
-  <text x="346" y="182">untagged 21.1M</text><text x="346" y="230">vendor gap 8.7M</text>
-  <text x="346" y="278">302 — Certification</text>
+  <text x="280" y="148" text-anchor="middle">246.5M</text>
+  <text x="416" y="152" text-anchor="middle" fill="${RED}">NOT SIGNED</text>
+  <text x="416" y="166" text-anchor="middle">302 — Certification</text>
 </g>
-<text x="464" y="38" text-anchor="end" fill="${RED}" ${M} font-size="10" font-weight="700">!</text>
-<text x="400" y="278" fill="${RED}" ${M} font-size="10" font-weight="700">NOT SIGNED</text>
 </svg>`
 
 const board12 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wireframe of the witness — the untagged node resolving">
@@ -151,7 +146,7 @@ const board12 = `<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" r
   <text x="30" y="86">key</text><text x="30" y="138">job</text><text x="30" y="196">owner</text>
   <text x="270" y="148" text-anchor="middle" text-decoration="line-through">untagged</text>
 </g>
-<text x="270" y="166" text-anchor="middle" fill="${GREEN}" ${M} font-size="10" font-weight="700">billing-service · evals-grid</text>
+<text x="270" y="166" text-anchor="middle" fill="${GREEN}" ${M} font-size="10" font-weight="700">orphaned keys · parallel jobs</text>
 <g fill="${MAP_TEXT}" ${M} font-size="10">
   <text x="196" y="136">21.1M</text>
 </g>
