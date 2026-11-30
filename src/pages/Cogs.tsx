@@ -134,7 +134,7 @@ export function Cogs() {
   useEffect(() => {
     document.title = 'The desk · le.cogs'
     const tag = document.querySelector('meta[name="description"]')
-    if (tag) tag.setAttribute('content', 'A staged month-end as a working desktop: three counts of one token bill, the document that convicts the thesis, and the map that closes them.')
+    if (tag) tag.setAttribute('content', 'A staged month-end on a staged desktop: three counts of one token bill, and the smoke-alarm that watches the normal transactions and catches the perturbation that wobbles the cost math.')
   }, [])
   const [scene, setScene] = useState<Scene>('desk')
 
@@ -142,11 +142,13 @@ export function Cogs() {
     <div className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
       <p className="text-xs uppercase tracking-[0.18em] text-pulse">The desk</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight text-cream sm:text-5xl">
-        Three numbers. One truth. Tomorrow's signature.
+        Three numbers, because nobody was watching the transactions.
       </h1>
       <p className="mt-4 max-w-2xl text-lg leading-8 text-muted">
         A month-end close, staged on a working desktop. The vendor, the meter and the engineers
-        each counted the same token bill; none of them agree, and the certification is due Sunday.
+        each counted the same token bill — three inferences, because no one observed the
+        transactions themselves. A smoke-alarm watches the normal flow: the perturbation is the
+        smoke, and the wobble in the cost math is the alarm. The certification is due Sunday.
         Double-click the broken icon — or press <span className="text-cream">Open the map</span> on the desk.
       </p>
 
@@ -320,18 +322,18 @@ export function Cogs() {
         </div>
         <div className="rounded-xl border border-line-soft bg-surface p-4">
           <p className={`${MONO} text-xs text-pulse`}>boards 8–9</p>
-          <p className="mt-1 text-xs leading-5">The click: a shortcut that points at nothing. The
-          machine says it was never produced.</p>
+          <p className="mt-1 text-xs leading-5">The click: a shortcut that points at nothing — the
+          monitor was never switched on.</p>
         </div>
         <div className="rounded-xl border border-line-soft bg-surface p-4">
           <p className={`${MONO} text-xs text-pulse`}>boards 10–13</p>
-          <p className="mt-1 text-xs leading-5">The map: three testimonies fold into one stream,
-          every token finds its owner, and the signature gets its support.</p>
+          <p className="mt-1 text-xs leading-5">The report: three testimonies fold into one stream.
+          The monitor already saw where every token went; the signature gets its support.</p>
         </div>
         <div className="rounded-xl border border-line-soft bg-surface p-4">
           <p className={`${MONO} text-xs text-pulse`}>board 14</p>
-          <p className="mt-1 text-xs leading-5">The line: spend is measurable, not inferred. The
-          desk is a costume; the seat is real.</p>
+          <p className="mt-1 text-xs leading-5">The line: spend is measurable, not inferred. A smoke-alarm
+          measures; the desk is a costume, and the monitor is the product.</p>
         </div>
       </div>
 
@@ -345,7 +347,9 @@ export function Cogs() {
 
       <p className="mt-6 max-w-2xl text-sm leading-6 text-muted">
         The company, the CFO and every number on the desk are invented. The shape of the problem
-        is not. The argument, the numbers and the limits are written down in{' '}
+        is not — and neither is the product. What is being sold is the monitor, not the map: a
+        smoke-alarm that observes the normal business transactions and catches the perturbation
+        that wobbles the cost math. The argument is written down in{' '}
         <a href={SOURCE} className="text-pulse underline decoration-pulse/30 underline-offset-4">
           the cost of goods
         </a>

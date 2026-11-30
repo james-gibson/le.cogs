@@ -212,7 +212,7 @@ const boards = [
 const total = boards.length
 
 const slides = [
-  { title: 'The CFO\u2019s Desk Pitch', tone: 'title', body: 'Fourteen boards. One focal object per frame, one second read, one thing each frame must not show. Two throughlines bind the set \u2014 the warmth rule and the red rule.', meta: false },
+  { title: 'The CFO\u2019s Desk Pitch', tone: 'title', body: 'Fourteen boards. The desktop is a costume \u2014 the certification requires none of it. What is being sold is the monitor: a smoke-alarm that observes the normal business transactions, where the perturbation is the smoke and the wobble in the cost math is the alarm. Two throughlines bind the boards \u2014 the warmth rule and the red rule.', meta: false },
   ...boards.map((b) => ({
     title: b.title,
     tone: b.tone,
@@ -221,7 +221,7 @@ const slides = [
     board: b.n,
     frame: b.frame,
   })),
-  { title: 'The still-life', tone: 'close', body: 'Four boards survive as a four-frame strip \u2014 the pitch\u2019s minimal skeleton: 1 \u2192 9 \u2192 11 \u2192 14. The room, the dialog, the map, the tagline. If the pitch cannot be told in those four stills, the story is being carried by the frames between them.', meta: false, kicker: 'throughline' },
+  { title: 'The still-life', tone: 'close', body: 'Four boards survive as a four-frame strip \u2014 the pitch\u2019s minimal skeleton: 1 \u2192 9 \u2192 11 \u2192 14. The room, the dialog, the map, the tagline. If the pitch cannot be told in those four stills, the story is being carried by the frames between them. The map boards are the monitor\u2019s report \u2014 what it saw while the desk was still arguing.', meta: false, kicker: 'throughline' },
 ]
 
 const slideCount = slides.length

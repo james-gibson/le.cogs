@@ -1,9 +1,13 @@
 # le.cogs — the cost of goods
 
 A staged month-end on a staged desktop. Three counts of the same token spend,
-one document that convicts the thesis, and the map that closes them.
+one document that convicts the thesis, and the monitor that closes them.
 
-The audience is the person who signs the cost-of-goods number. The assumption
+The desktop is a costume: the certification requires none of it. What is being
+sold is the monitor — a smoke-alarm that observes the normal business
+transactions, where the perturbation is the smoke and the wobble in the cost
+math is the alarm. The audience is the person who signs the cost-of-goods
+number. The assumption
 is that you can read a profit-and-loss statement; nothing about AI is assumed.
 The entrance is [the desk](https://james-gibson.github.io/le.cogs/), rendered
 as a working desktop. Double-click the broken icon — or press **Open the map**.
@@ -18,8 +22,9 @@ as a working desktop. Double-click the broken icon — or press **Open the map**
   why no single number owns the truth.
 - **The ironic circle** — why "more tokens" was supposed to show up in the cost
   of goods sold, and what the statement actually says.
-- **The map** — what the reveal introduces: a per-feature attribution that
-  closes the gaps and turns the signature into something supportable.
+- **The monitor** — what the reveal introduces: a smoke-alarm that observes the
+  normal transactions and reports the per-feature attribution that closes the gaps
+  and turns the signature into something supportable.
 
 ## What is staged, and what is not
 
@@ -51,13 +56,14 @@ up 2.0% — a dollar thirteen of tokens for every new dollar of service revenue,
 before hosting, support and the rest. The statement was built to show the
 thesis working. It convicts it instead.
 
-## The map
+## The monitor
 
-The desk has a shortcut that points at nothing — an attribution map that was
-never produced. The reveal produces it: every token to a feature, every feature
-to an invoice line, a budget line and the exact cell it made in the workpaper.
-The three testimonies fold into one stream; nothing is erased, and the untagged
-tokens are attributed rather than forgiven. The last edge lands on the
+The desk has a shortcut that points at nothing — a monitor that was never
+switched on. The reveal switches it on: it has been observing the normal
+transactions all along, and its report attributes every token to a feature, every
+feature to an invoice line, a budget line and the exact cell it made in the
+workpaper. The three testimonies fold into one stream; nothing is erased, and the
+untagged tokens are attributed rather than forgiven. The last edge lands on the
 certification, and the signature gets its support.
 
 ## What it costs without it
