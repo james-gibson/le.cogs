@@ -3,13 +3,14 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "The cost of goods — a staged month-end on a staged desktop. Three counts of one token bill, and the map that closes them.",
+  "description": "The cost of goods \u2014 a staged month-end on a staged desktop. Three counts of one token bill, and the map that closes them.",
   "homepage": "https://james-gibson.github.io/le.cogs/",
   "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "tsc --noEmit && vite build && node scripts/deck.mjs",
+    "preview": "vite preview",
+    "deck": "node scripts/deck.mjs"
   },
   "dependencies": {
     "@ui-sdk/core": "^0.1.0-beta.1",

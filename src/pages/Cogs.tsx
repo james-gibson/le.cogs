@@ -26,6 +26,7 @@ const MONO = 'font-[family-name:var(--os9-font-mono)]'
 const HEAD = 'font-[family-name:var(--os9-font-heading)]'
 
 const SOURCE = 'https://github.com/james-gibson/le.cogs'
+const DECK = 'deck.html'
 
 const WORKPAPER: Array<{ label: string; value: string; strong?: boolean; warn?: boolean }> = [
   { label: 'Beginning inventory', value: '1,842,000' },
@@ -333,6 +334,14 @@ export function Cogs() {
           desk is a costume; the seat is real.</p>
         </div>
       </div>
+
+      <p className="mt-4 max-w-2xl text-sm leading-6 text-muted">
+        The fourteen boards that staged the desk, broken into slides:{' '}
+        <a href={DECK} className="text-pulse underline decoration-pulse/30 underline-offset-4">
+          the deck
+        </a>
+        .
+      </p>
 
       <p className="mt-6 max-w-2xl text-sm leading-6 text-muted">
         The company, the CFO and every number on the desk are invented. The shape of the problem
